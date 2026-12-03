@@ -114,6 +114,12 @@ Retroma includes built-in styling for **23 alternative checkbox types**. To use 
 
 ---
 
+## OpenMono
+
+[Install Awesome Retroma with BRAT](#install-with-brat), then open Style Manager. Select **OpenMono Kinky** under **Theme font** for the interface and note text, and **OpenMono Nerd** under **Code font** for monospace text and code. If you previously chose a separate **Markdown editor font**, set it to **Theme font** or **OpenMono Kinky**. When a built-in Theme font is active, it takes precedence over a conflicting editor font selection.
+
+Both families are embedded in the theme. Kinky includes regular, bold, italic, and bold italic. Nerd includes regular, with bold and italic synthesized as needed.
+
 ## Per-Note Font
 
 You can override the font on a **per-note basis** using Obsidian's built-in `cssclasses` property combined with any of Retroma's `rtm-font-*` classes. This lets individual notes use a different typeface without touching your global Style Manager settings.
@@ -140,6 +146,7 @@ cssclasses:
 | `rtm-font-excalifont` | Excalifont |
 | `rtm-font-fraunces` | Fraunces |
 | `rtm-font-ia-writer-mono` | iA Writer Mono |
+| `rtm-font-openmono-kinky` | OpenMono Kinky |
 | `rtm-font-press-start-2p` | Press Start 2P |
 | `rtm-font-space-grotesk` | Space Grotesk |
 | `rtm-font-special-elite` | Special Elite |
@@ -401,6 +408,7 @@ I welcome contributions of all kinds! If you're interested in helping out, pleas
 - [Excalifont](https://plus.excalidraw.com/excalifont)
 - [Fraunces](https://fonts.google.com/specimen/Fraunces)
 - [iA Writer Mono](https://github.com/iaolo/iA-Fonts/tree/master/iA%20Writer%20Mono)
+- [OpenMono Kinky and OpenMono Nerd](https://openmono.com/)
 - [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk)
 - [Special Elite](https://fonts.google.com/specimen/Special+Elite)
 - [VT323](https://fonts.google.com/specimen/VT323)
